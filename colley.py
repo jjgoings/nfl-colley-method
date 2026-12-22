@@ -39,8 +39,8 @@ def colley(num_teams,num_games,my_teams,my_games,weighting):
       #  my_games[game,7] = my_games[game,7] - homeadvantage
       #else:
       #  continue
-      w = my_games[game,2] - 1.0
-      l = my_games[game,5] - 1.0
+      w = my_games[game,2] - 1
+      l = my_games[game,5] - 1
       #if (my_games[game,4] == my_games[game,7]): # don't count ties
       #  continue
       if abs(my_games[game,4] - my_games[game,7]) <= winmargin:
