@@ -5,7 +5,7 @@ from colley import colley
 from finalsort import *
 
 def usage():
-    print "usage: python %s [-e] -y <year>" % sys.argv[0]
+    print("usage: python %s [-e] -y <year>" % sys.argv[0])
 
 def main():
     try:
